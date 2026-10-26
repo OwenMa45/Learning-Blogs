@@ -95,6 +95,18 @@ python -m http.server 8000 --directory dist
 
 ## 已有功能
 
+### 机器人自我改进精读系列
+
+2026-10-26 更新，三篇互相链接，包含方法流程示意、实验协议对照、VLA 接口说明与可展开的复习问答：
+
+- [ASPIRE：把机器人调试经验积累成可复用技能](https://owenma45.github.io/Learning-Blogs/posts/aspire-agentic-skills/)
+- [ENPIRE：让真实机器人自主开展策略改进实验](https://owenma45.github.io/Learning-Blogs/posts/enpire-physical-autoresearch/)
+- [ASPIRE 与 ENPIRE：联系、共性与区别](https://owenma45.github.io/Learning-Blogs/posts/aspire-vs-enpire/)
+
+文章源码位于 `content/posts/2026-10-26-*.md`，系列样式位于 `public/assets/agentic-reading.css`。论文数据、教学伪代码与阅读推论均在正文中区分；引用原文和项目入口，未将完整论文 PDF 再分发到仓库。
+
+### 站点功能
+
 - 中文阅读排版，手机与桌面布局，深浅色切换。
 - 标题、标签与正文搜索（Ctrl/Cmd + K）。
 - 专题筛选、归档、文章目录、阅读进度与代码复制。
@@ -107,3 +119,4 @@ python -m http.server 8000 --directory dist
 ## 第三方许可
 
 Markdown 解析使用 Marked **17.0.5**，以 MIT 许可证分发，原始许可证见 `scripts/vendor/MARKED-LICENSE.md`。压缩文件保留其上游声明。其余站点代码与示例内容保留作者权利，未指定额外开放许可证。
+
