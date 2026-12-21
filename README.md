@@ -47,6 +47,23 @@ draft: false
 - 图片放在 `public/assets/`，正文可写 `![说明]({{base}}/assets/example.png)`，`{{base}}` 构建时会替换为站点前缀。
 - 初始的三篇文章为建站示例与使用指南；可以修改、删除或改成草稿。
 
+### 具身智能的子分类
+
+新笔记仍放在 `content/posts/`。例如，发布到 [RUA](https://owenma45.github.io/Learning-Blogs/topics/#embodied-rua) 时，将上面模板中的 `category` 一行替换为下面两行。
+
+```yaml
+category: "embodied"
+subcategory: "rua"
+```
+
+| 子分类 | `subcategory` | 用途 |
+| --- | --- | --- |
+| [基础知识](https://owenma45.github.io/Learning-Blogs/topics/#embodied-basics) | `basics` | 机器人学习论文阅读框架 |
+| [RSI](https://owenma45.github.io/Learning-Blogs/topics/#embodied-rsi) | `rsi` | ASPIRE、ENPIRE 精读及两篇论文的对比 |
+| [RUA](https://owenma45.github.io/Learning-Blogs/topics/#embodied-rua) | `rua` | RUA 系列笔记 |
+
+子分类名称和顺序由 `site.config.json` 中对应专题的 `subtopics` 决定。即使还没有文章，专题页也会保留子分类入口。
+
 ## 本地开发
 
 需要 Node.js 22 或更高版本。Markdown 解析器随仓库附带，无需 `npm install`。

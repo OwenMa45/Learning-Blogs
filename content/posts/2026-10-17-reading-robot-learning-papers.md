@@ -3,6 +3,7 @@ title: "读一篇机器人学习论文，先回答这六个问题"
 date: "2026-10-17"
 slug: "reading-robot-learning-papers"
 category: "embodied"
+subcategory: "basics"
 tags: ["论文阅读", "机器人学习", "阅读方法"]
 excerpt: "先理清任务、观测、动作和训练信号，再判断实验到底支持了什么结论。"
 kind: "阅读方法示例"

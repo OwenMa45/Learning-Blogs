@@ -3,6 +3,7 @@ title: "精读 ASPIRE：把机器人调试经验积累成可复用技能"
 date: "2026-10-26"
 slug: "aspire-agentic-skills"
 category: "embodied"
+subcategory: "rsi"
 tags: ["ASPIRE", "Agentic Robotics", "Code-as-Policy", "技能库", "持续学习"]
 excerpt: "从逐调用执行记录、技能入库验证到程序进化搜索，理解冻结大模型怎样通过代码和外部记忆持续改进，并核对跨任务与真机迁移实验。"
 kind: "论文精读"

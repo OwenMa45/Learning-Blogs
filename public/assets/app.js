@@ -51,10 +51,26 @@
     if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch();}
   });
   const shortcut=$('.search-open kbd');if(shortcut && !/Mac|iPhone|iPad/.test(navigator.platform))shortcut.textContent='Ctrl K';
-  $$('.filter').forEach(button=>button.addEventListener('click',()=>{
-    $$('.filter').forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));});
-    let count=0;$$('.post-list .post-row').forEach(row=>{row.hidden=button.dataset.filter!=='all'&&row.dataset.category!==button.dataset.filter;if(!row.hidden)count++;});
-    const empty=$('.filter-empty'); if(empty)empty.hidden=!!count;
+  $$('.filters .filter').forEach(button=>button.addEventListener('click',()=>{
+    const category = button.dataset.filter ?? button.closest('.subfilters').dataset.parent;
+    const subcategory = button.dataset.subfilter || '';
+    $$('.subfilters').forEach(group => { group.hidden = group.dataset.parent !== category; });
+    $$('.filters .filter').forEach(b => {
+      const active = b.dataset.filter === category || b.dataset.subfilter === subcategory;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    let count = 0;
+    $$('.post-list .post-row').forEach(row => {
+      row.hidden = (category !== 'all' && row.dataset.category !== category)
+        || (subcategory !== '' && row.dataset.subcategory !== subcategory);
+      if (!row.hidden) {
+        count++;
+        row.querySelector('.row-number').textContent = String(count).padStart(2, '0');
+      }
+    });
+    $('#note-count').textContent = `${count} 篇记录`;
+    $('.filter-empty').hidden = count > 0;
   }));
   $$('.prose table').forEach(table=>{
     if(table.closest('.table-scroll'))return;const wrapper=document.createElement('div');wrapper.className='table-scroll';wrapper.tabIndex=0;wrapper.setAttribute('role','region');wrapper.setAttribute('aria-label','可横向滚动的数据表');table.before(wrapper);wrapper.append(table);

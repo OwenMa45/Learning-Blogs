@@ -3,6 +3,7 @@ title: "ASPIRE 与 ENPIRE 对比：技能经验怎样积累，真机研究怎样
 date: "2026-10-26"
 slug: "aspire-vs-enpire"
 category: "embodied"
+subcategory: "rsi"
 tags: ["ASPIRE", "ENPIRE", "论文对比", "Agentic Robotics", "自我改进"]
 excerpt: "同一合作网络下的两条互补路线：从改进对象、反馈、记忆、搜索和实验协议，区分机器人程序的持续学习与真实世界的自动策略研究。"
 kind: "对比总结"

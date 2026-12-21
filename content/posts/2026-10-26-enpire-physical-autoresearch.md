@@ -3,6 +3,7 @@ title: "精读 ENPIRE：让真实机器人自主开展策略改进实验"
 date: "2026-10-26"
 slug: "enpire-physical-autoresearch"
 category: "embodied"
+subcategory: "rsi"
 tags: ["ENPIRE", "Physical Autoresearch", "强化学习", "VLA", "实验设计"]
 excerpt: "拆解自动复位、成功验证、算法搜索与机器人集群，逐项梳理实验设计，并解释 coding agent 如何通过工具接口组合 VLA 与传统规划。"
 kind: "论文精读"
